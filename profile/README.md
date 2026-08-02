@@ -1,9 +1,7 @@
-### Rantai Media Digital
-
 <p align="center">
 <picture>
-    <source srcset="./../assets/logomark/logomark_dark.svg" media="(prefers-color-scheme: dark)">
-    <img align="center" width="350" alt="Rantai Media Digital Logo" src="./../assets/logomark/logomark_light.svg">
+    <source srcset="./../assets/logomark/logomark_black.svg" media="(prefers-color-scheme: dark)">
+    <img align="center" width="640" alt="Rantai Media Digital Logo" src="./../assets/logomark/logomark_white.svg">
 </picture>
 </p>
 
